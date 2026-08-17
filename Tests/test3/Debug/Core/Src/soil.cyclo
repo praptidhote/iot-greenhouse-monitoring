@@ -1,0 +1,2 @@
+../Core/Src/soil.c:6:10:SoilMoisture_ReadRaw	1
+../Core/Src/soil.c:21:9:SoilMoisture_ReadPercentage	3

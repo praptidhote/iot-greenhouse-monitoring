@@ -1,0 +1,2 @@
+../Core/Src/soil.c:6:10:SoilMoisture_ReadRaw	16	static
+../Core/Src/soil.c:21:9:SoilMoisture_ReadPercentage	16	static

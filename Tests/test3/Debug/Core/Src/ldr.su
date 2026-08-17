@@ -1,0 +1,2 @@
+../Core/Src/ldr.c:6:10:LDR_ReadRaw	32	static
+../Core/Src/ldr.c:27:9:LDR_ReadPercentage	16	static
